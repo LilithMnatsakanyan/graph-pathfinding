@@ -1,4 +1,4 @@
-# Graph Theory Analysis & Pathfinding
+# 📊 Graph Theory Analysis & Pathfinding
 
 ## 📌 Introduction to Graphs  
 Graphs are fundamental structures in computer science and mathematics, representing relationships between objects. A **directed graph** consists of vertices (nodes) connected by edges (arcs) with a specific direction. Graphs are widely used in network analysis, route optimization, dependency resolution, and many other applications.
