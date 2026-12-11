@@ -1,9 +1,9 @@
-# 📊 Longest Pathfinding and Analysis in Directed Graphs
+# Longest Pathfinding and Analysis in Directed Graphs
 
-## 📌 Introduction  
+## Introduction
 This project aims to analyze a **document flow diagram** represented as a directed graph. The graph's vertices represent **documents**, and edges represent **information flows** between them. The goal is to analyze the graph structure, determine the **longest path**, and compute additional key metrics.
 
-### Problem Overview  
+### Problem Overview
 The following key aspects are analyzed:
 
 1. **Identifying Key Elements**:  
@@ -28,7 +28,7 @@ The following key aspects are analyzed:
    - Utilizes **NumPy** for efficient matrix operations and computations  
 
 ---
-## 🚀 How to Use  
+## How to Use
 1. **Clone the repository**:  
    ```bash
    git clone https://github.com/LilithMnatsakanyan/Graph-Theory-Analysis-Pathfinding.git
@@ -39,19 +39,12 @@ The following key aspects are analyzed:
 4. **View computed matrices, connectivity details, and performance indicators**
 
 ---
-### 📂 Project Structure  
-```
-Longest-Path-Analysis/
-│── graph_analysis.py          # Main script for analyzing the graph
-│── README.md                  # Documentation
-```
-
-## 📸 Example Graph  
+## Example Graph
 Below is an example visualization of a document flow graph:  
 
 ![longest_path_graph.png](..%2FImages%2Flongest_path_graph.png)
 
-## 🔍 Sample Input Matrix  
+## Sample Input Matrix
 A sample directed graph represented in matrix form:
 ```python
 matrix = [
@@ -64,15 +57,15 @@ matrix = [
 ]
 ```
 ---
-## ✨ Features  
-✔️ Automated longest path computation  
-✔️ Supports user-defined graph input  
-✔️ Outputs key graph properties and connectivity matrices  
-✔️ Structured and modular code for easy modifications  
-✔️ Utilizes **NumPy** for efficient computations  
+## Features
+ Automated longest path computation  
+ Supports user-defined graph input  
+ Outputs key graph properties and connectivity matrices  
+ Structured and modular code for easy modifications  
+ Utilizes **NumPy** for efficient computations  
 
 ---
-## 🔍 Analysis Results  
+## Analysis Results
 Based on the conducted analysis, the **rationality of the document flow scheme** within the given graph was evaluated. The analysis determined that:  
 
 **"The document flow process in the system is organized in an irrational manner."**  
