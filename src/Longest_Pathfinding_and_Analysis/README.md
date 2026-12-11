@@ -31,8 +31,8 @@ The following key aspects are analyzed:
 ## How to Use
 1. **Clone the repository**:  
    ```bash
-   git clone https://github.com/LilithMnatsakanyan/Graph-Theory-Analysis-Pathfinding.git
-   cd Longest_Pathfinding_and_Analysis
+   git clone https://github.com/LilithMnatsakanyan/graph-pathfinding.git
+   cd graph-pathfinding/src/Longest_Pathfinding_and_Analysis
    ```
 2. **Add a directed graph in matrix format**
 3. **Run the program** to analyze **longest path structures**

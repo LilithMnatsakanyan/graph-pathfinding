@@ -55,25 +55,23 @@ While these algorithms were studied, the focus of this project remains on implem
  Modular and structured for easy modifications  
 
 ## How to Use
-1. **Clone the repository**:  
+1. **Clone the repository**:
    ```bash
-   git clone https://github.com/LilithMnatsakanyan/Graph-Theory-Analysis-Pathfinding.git
-   cd Graph-Theory-Analysis-Pathfinding
+   git clone https://github.com/LilithMnatsakanyan/graph-pathfinding.git
+   cd graph-pathfinding
    ```
 
-2. **Run the analysis scripts**:  
-   - **For longest path analysis**:  
+2. **Run the analysis scripts**:
+   - **Longest path analysis**:
      ```bash
-     cd Longest-Path-Analysis
-     python graph_analysis.py
+     python src/Longest_Pathfinding_and_Analysis/graph_analysis.py
      ```
 
-   - **For shortest path analysis** (choose a method):  
+   - **Shortest path** (choose a method):
      ```bash
-     cd Shortest-Path-Analysis
-     python shortest_path_dijkstra.py        # Run Dijkstra's algorithm
-     python shortest_path_bellman_ford.py    # Run Bellman-Ford algorithm
-     python shortest_path_iteration_method.py # Run iterative method
+     python src/Shortest_Pathfinding/shortest_path_dijkstra.py          # Dijkstra's algorithm
+     python src/Shortest_Pathfinding/shortest_path_bellman_ford.py      # Bellman-Ford algorithm
+     python src/Shortest_Pathfinding/shortest_path_iteration_method.py  # iterative method
      ```
 
 ## Additional Information
