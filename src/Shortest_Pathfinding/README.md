@@ -28,7 +28,7 @@ The following aspects are analyzed:
 1. **Clone the repository**:  
    ```bash
    git clone https://github.com/LilithMnatsakanyan/graph-pathfinding.git
-   cd Shortest_Pathfinding_and_Analysis
+   cd graph-pathfinding/src/Shortest_Pathfinding
    ```
 2. **Add a directed graph in matrix format**
 3. **Run the program** to compute the **shortest path**
